@@ -1,9 +1,9 @@
 {
   "changed": [],
   "comparable": true,
-  "from_scan": "2026-12-06T00:24:16Z",
+  "from_scan": "2026-12-07T00:24:30Z",
   "gained": [],
-  "generated_at": "2026-12-07T00:24:51Z",
+  "generated_at": "2026-12-08T00:22:51Z",
   "lost": [],
   "schema_version": 2,
   "summary": {
@@ -11,5 +11,5 @@
     "gained": 0,
     "lost": 0
   },
-  "to_scan": "2026-12-07T00:24:30Z"
+  "to_scan": "2026-12-08T00:22:31Z"
 }
