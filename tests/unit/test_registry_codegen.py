@@ -72,9 +72,9 @@ def test_default_snapshot_preserves_hash_entries_and_special_ranges() -> None:
     """Load the pinned snapshot without losing any registry data."""
     snapshot = registry_codegen.load_snapshot()
 
-    assert len(snapshot.payload) == 1276
+    assert len(snapshot.payload) == 1253
     assert hashlib.sha256(snapshot.payload).hexdigest() == (
-        "524869acd538a7af1daae75ffb95f64079442bc02aea2ab4ca696aabd73f9393"
+        "0f46b15e524195b73bc5d4edc900e57c561087d7c643c7a3a5e7fcf07595ed4f"
     )
     assert [entry.key for entry in snapshot.entries] == list(range(13))
     assert snapshot.entries[5].name == "ech"

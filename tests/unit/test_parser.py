@@ -187,10 +187,10 @@ class TestParseHttpsRecord:
         assert 5 not in CLIENT_SUPPORTED_PARAM_KEYS
         assert not set(range(7, 13)).intersection(CLIENT_SUPPORTED_PARAM_KEYS)
         assert param_key_name(9) == "tls-supported-groups"
-        assert SVCPARAM_REGISTRY_METADATA["version"] == "2026-06-25"
-        assert SVCPARAM_REGISTRY_METADATA["snapshot_date"] == "2026-11-03"
+        assert SVCPARAM_REGISTRY_METADATA["version"] == "2026-12-03"
+        assert SVCPARAM_REGISTRY_METADATA["snapshot_date"] == "2026-12-14"
         assert SVCPARAM_REGISTRY_METADATA["content_sha256"] == (
-            "524869acd538a7af1daae75ffb95f64079442bc02aea2ab4ca696aabd73f9393"
+            "0f46b15e524195b73bc5d4edc900e57c561087d7c643c7a3a5e7fcf07595ed4f"
         )
         assert result["validator_ruleset_version"] == VALIDATOR_RULESET_VERSION
         detail = next(item for item in result["records"][0]["param_details"] if item["key"] == 9)
