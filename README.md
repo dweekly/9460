@@ -142,7 +142,7 @@ Feature metrics are computed only from the appropriate usable records. For examp
 ### SvcParam registry reproducibility
 
 SvcParam registry code is generated from checked-in evidence, not from a live network fetch during
-normal builds. [`src/data/iana/dns-svcparamkeys-2026-06-25.csv.b64`](src/data/iana/dns-svcparamkeys-2026-06-25.csv.b64)
+normal builds. [`src/data/iana/dns-svcparamkeys-2026-12-03-retrieved-2026-12-14.csv.b64`](src/data/iana/dns-svcparamkeys-2026-12-03-retrieved-2026-12-14.csv.b64)
 contains the exact upstream IANA CSV bytes encoded as base64 so checkout and text tooling cannot
 normalize its line endings. [`src/data/iana/dns-svcparamkeys.json`](src/data/iana/dns-svcparamkeys.json)
 records the source URLs, IANA last-updated date, retrieval date, payload encoding, decoded length,
